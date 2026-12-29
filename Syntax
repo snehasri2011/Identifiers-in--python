@@ -1,0 +1,9 @@
+#example for identifiers
+#ways of writing an identifiers
+
+Number_1
+Apple_2
+# it is a  way of writing  an identifiers. here, the rules are applied . Here , the uppercase(A-Z) , lowercase(a-z) , digits(0-9) , and underscore( _ ) . 
+
+num&_56    # It is wrong way of writing an identifiers
+sat @ 98_2
